@@ -49,6 +49,7 @@ Frameworks             |  Language
 [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=nodejs,tailwind,nuxt,laravel&includeNames=true&theme=darkmode)](https://github.com/Wahyundra/) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?languages=js,python,html,css,go,mysql&includeNames=true&theme=darkmode)](https://github.com/Wahyundra/) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?software=linux,windows,vscode&includeNames=true)](https://github.com/Wahyundra/)
 
 ### My GitHub Stats 😎
+---
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Wahyundra&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
@@ -78,6 +79,7 @@ Frameworks             |  Language
 </div> -->
 
 ### My Social Media
+---
 
 <div align="left">
   <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
@@ -93,6 +95,7 @@ Frameworks             |  Language
 <br clear="both">
 
 ### Play Games With Me
+---
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wahyundra/Wahyundra/pacman-output/pacman-contribution-graph-dark.svg">
