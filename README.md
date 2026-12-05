@@ -10,8 +10,9 @@
   <img
     alt="banner"
     src="https://4kwallpapers.com/images/walls/thumbs_3t/13660.png"
-    width="100%"
-    style="border-radius: 15px;"
+    width="95%"
+    height="235"
+    style="object-fit: cover; border-radius: 8px;"
   />
 </p>
 
@@ -95,7 +96,7 @@ Frameworks             |  Language
 
 ###
 ###
-### Play Games With Me
+<!-- ### Play Games With Me -->
 
 <br clear="both">
 
