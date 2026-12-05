@@ -41,12 +41,12 @@ Junior Software Developer | Student | Open Source Contributor | Tech Enthusiast
 As a student majoring in Software and Game Development (PPLG) with a strong interest in technology and software development, I am currently focused on enhancing my teamwork and communication skills. Furthermore, I am continuously refining my hard skills by learning various programming languages ​​that I have not previously encountered.
 
 <p align="center">
-  <img alt="chart" src="https://shieldcn.dev/chart/github/commits/justinedevs.svg?bg=transparent&amp;border=false&amp;logo=false&amp;width=1030&amp;title=Total+Activity&amp;icon=github" />
+  <img alt="chart" src="https://shieldcn.dev/chart/github/commits/Wahyundra.svg?bg=transparent&amp;border=false&amp;logo=false&amp;width=1030&amp;title=Total+Activity&amp;icon=github" />
 </p>
 
 Frameworks             |  Language
 :-------------------------:|:-------------------------:
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=nodejs,tailwind,nuxt&includeNames=true&theme=darkmode)](https://github.com/justinedevs) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?languages=js,python,html,css,go,mysql,visualstudio&includeNames=true&theme=darkmode)](https://github.com/justinedevs/) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?software=linux,windows,vscode&includeNames=true)](https://github.com/justinedevs/)
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=nodejs,tailwind,nuxt&includeNames=true&theme=darkmode)](https://github.com/justinedevs) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?languages=js,python,html,css,go,mysql,visualstudio&includeNames=true&theme=darkmode)](https://github.com/justinedevs/) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?software=linux,windows,vscode&includeNames=true)](https://github.com/Wahyundra/)
 
 ### My GitHub Stats 😎
 
