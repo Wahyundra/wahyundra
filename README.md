@@ -7,7 +7,11 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=%F0%9F%91%8BHi%2C+thanks+for+visiting+my+profile)](https://git.io/typing-svg)
 <p align="center">
-  <img alt="banner" src="https://shieldcn.dev/header/gradient.svg?size=wide&mode=dark&image=https%3A%2F%2F4kwallpapers.com%2Fimages%2Fwalls%2Fthumbs_3t%2F13660.png"" />
+  <img
+    alt="banner"
+    src="https://4kwallpapers.com/images/walls/thumbs_3t/13660.png"
+    width="100%"
+  />
 </p>
 
 <!-- ### About Me
@@ -59,12 +63,12 @@ Frameworks             |  Language
 <img align="right" height="150" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjU3aG5mdHlwNWxpZm1hNmZkZWd1enhpa2Y1bDc5b2l4dzJ6bTJ0ciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/35NGT2lm6mfHlNAkMu/giphy.gif"  />
 <img align="right" height="150" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmJrZDF3YmpsZDZkOXIxMTNoZXI1eTA0Zmx6MGRlZHN5a3hnZ3ExciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ToMjGpxTlAYheykhQQw/giphy.gif"  />
 
-###
+<!-- ###
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
   <img width="12" />
-  <!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  /> -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
   <img width="12" />
@@ -75,7 +79,7 @@ Frameworks             |  Language
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-</div>
+</div> -->
 
 ### 
 
