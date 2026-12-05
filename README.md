@@ -11,8 +11,7 @@
     alt="banner"
     src="https://4kwallpapers.com/images/walls/thumbs_3t/13660.png"
     width="100%"
-    height="235"
-    style="object-fit: cover; border-radius: 8px;"
+    style="max-width: 750px; height: auto; border-radius: 8px;"
   />
 </p>
 
