@@ -7,7 +7,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=%F0%9F%91%8BHi%2C+thanks+for+visiting+my+profile)](https://git.io/typing-svg)
 <p align="center">
-  <img alt="banner" src="https://shieldcn.dev/header/gradient.svg?size=wide&amp;mode=dark&amp;image=https://wahyuindrasetiawan.my.id/assets/kembangpos5.jpg" />
+  <img alt="banner" src="https://shieldcn.dev/header/gradient.svg?size=wide&amp;mode=dark&amp;image=awesome.png" />
 </p>
 
 <!-- ### About Me
@@ -46,7 +46,7 @@ As a student majoring in Software and Game Development (PPLG) with a strong inte
 
 Frameworks             |  Language
 :-------------------------:|:-------------------------:
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=nodejs,tailwind,nuxt&includeNames=true&theme=darkmode)](https://github.com/Wahyundra/) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?languages=js,python,html,css,go,mysql,laravel&includeNames=true&theme=darkmode)](https://github.com/Wahyundra/) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?software=linux,windows,vscode&includeNames=true)](https://github.com/Wahyundra/)
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=nodejs,tailwind,nuxt,laravel&includeNames=true&theme=darkmode)](https://github.com/Wahyundra/) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?languages=js,python,html,css,go,mysql&includeNames=true&theme=darkmode)](https://github.com/Wahyundra/) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?software=linux,windows,vscode&includeNames=true)](https://github.com/Wahyundra/)
 
 ### My GitHub Stats 😎
 
