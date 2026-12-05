@@ -10,7 +10,7 @@
   <img
     alt="banner"
     src="https://4kwallpapers.com/images/walls/thumbs_3t/13660.png"
-    width="95%"
+    width="100%"
     height="235"
     style="object-fit: cover; border-radius: 8px;"
   />
@@ -95,8 +95,8 @@ Frameworks             |  Language
 </div>
 
 ###
-###
-<!-- ### Play Games With Me -->
+
+### Play Games With Me
 
 <br clear="both">
 
@@ -110,7 +110,7 @@ Frameworks             |  Language
 
 <!-- <img src="https://raw.githubusercontent.com/Wahyundra/Wahyundra/snake-output/snake.svg" alt="Snake animation" /> -->
 
-###
+### My Favorite Music 🎵
 
 ![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=31a5jgeixe5keqjcypbfleeipdbe&unique={true|1|on|yes})
 
