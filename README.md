@@ -110,7 +110,20 @@ Frameworks             |  Language
 
 ###
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=Wahyundra.Wahyundra&"  />
-</div>
+</div> -->
+
+<p align="center">
+  <br /><br />
+  <i>"See the Network with other Perspectives."</i>
+  <br /><br />
+  <a href="#top">
+    <img src="https://img.shields.io/badge/Back%20to%20the%20Top-2d2d2d?style=for-the-badge&logo=github&logoColor=white" alt="Back to the Top"/>
+  </a>
+</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0066ff&section=footer" />
+</p>
+
 
