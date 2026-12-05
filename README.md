@@ -7,7 +7,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=%F0%9F%91%8BHi%2C+thanks+for+visiting+my+profile)](https://git.io/typing-svg)
 <p align="center">
-  <img alt="banner" src="https://shieldcn.dev/header/gradient.svg?size=wide&amp;mode=dark&amp;image=img/awesome.png" />
+  <img alt="banner" src="https://shieldcn.dev/header/gradient.svg?size=wide&mode=dark&image=https%3A%2F%2F4kwallpapers.com%2Fimages%2Fwalls%2Fthumbs_3t%2F13660.png"" />
 </p>
 
 <!-- ### About Me
