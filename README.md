@@ -1,7 +1,7 @@
 <!-- # Hi there 👋 -->
 <!-- <h1 align="center">Hi 👋! My name is Wahyu Indra Setiawan</h1> -->
 
-###
+<!-- ### -->
 
 <!-- ![banner](img/banner.png) -->
 
@@ -10,16 +10,43 @@
   <img alt="banner" src="https://shieldcn.dev/header/gradient.svg?size=wide&amp;mode=dark&amp;image=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5616AQGP1KJ3A3zCXQ%2Fprofile-displaybackgroundimage-shrink_350_1400%2FB56Z.B6RRqKUAY-%2F0%2F1784590964070%3Fe%3D1787788800%26v%3Dbeta%26t%3Dgl6WOe6j8NDVBCh5bE3wmcoJ8gC_PjFGkMQal5q2Glc" />
 </p>
 
-### About Me
+<!-- ### About Me
 
 - 🔭 I’m Student from Indonesia
 - 🌱 I’m currently learning Laravel framework
-<!-- - 👯 I’m looking to collaborate on ... -->
-<!-- - 🤔 I’m looking for help with ... -->
-<!-- - 💬 Ask me about ... -->
-<!-- - 📫 How to reach me: ... -->
-<!-- - 😄 Pronouns: ... -->
-- ⚡ Fun fact: I love to play Badminton and watch anime
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ... -->
+
+<p align="center">
+  <a href="https://github.com/Wahyundra">
+    <img src="https://img.shields.io/badge/GitHub-Visit-333333?style=for-the-badge&logo=github&logoColor=white&labelColor=333333" alt="GitHub">
+  </a>
+
+  <a href="https://x.com/ndrapwb">
+    <img src="https://img.shields.io/badge/Follow-333333?style=for-the-badge&logo=x&logoColor=white&labelColor=333333" alt="X">
+  </a>
+
+  <a href="https://wahyuindrasetiawan.my.id/">
+    <img src="https://img.shields.io/badge/Website-Visit-333333?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=333333" alt="Website">
+  </a>
+</p>
+
+## Overview
+
+Junior Software Developer | Student | Open Source Contributor | Tech Enthusiast
+
+As a student majoring in Software and Game Development (PPLG) with a strong interest in technology and software development, I am currently focused on enhancing my teamwork and communication skills. Furthermore, I am continuously refining my hard skills by learning various programming languages ​​that I have not previously encountered.
+
+<p align="center">
+  <img alt="chart" src="https://shieldcn.dev/chart/github/commits/justinedevs.svg?bg=transparent&amp;border=false&amp;logo=false&amp;width=1030&amp;title=Total+Activity&amp;icon=github" />
+</p>
+
+Frameworks             |  Language
+:-------------------------:|:-------------------------:
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?frameworks=nodejs,tailwind,nuxt&includeNames=true&theme=darkmode)](https://github.com/justinedevs) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?languages=js,python,html,css,go,mysql,visualstudio&includeNames=true&theme=darkmode)](https://github.com/justinedevs/) |  [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?software=linux,windows,vscode&includeNames=true)](https://github.com/justinedevs/)
 
 ### My GitHub Stats 😎
 
