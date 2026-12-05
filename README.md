@@ -90,9 +90,9 @@ Frameworks             |  Language
 
 ###
 
-### Play Games With Me
-
 <br clear="both">
+
+### Play Games With Me
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wahyundra/Wahyundra/pacman-output/pacman-contribution-graph-dark.svg">
