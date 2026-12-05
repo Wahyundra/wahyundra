@@ -57,8 +57,8 @@ Frameworks             |  Language
 
 ### 
 
-<img align="right" height="150" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjU3aG5mdHlwNWxpZm1hNmZkZWd1enhpa2Y1bDc5b2l4dzJ6bTJ0ciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/35NGT2lm6mfHlNAkMu/giphy.gif"  />
-<img align="right" height="150" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmJrZDF3YmpsZDZkOXIxMTNoZXI1eTA0Zmx6MGRlZHN5a3hnZ3ExciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ToMjGpxTlAYheykhQQw/giphy.gif"  />
+<img align="center" height="150" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjU3aG5mdHlwNWxpZm1hNmZkZWd1enhpa2Y1bDc5b2l4dzJ6bTJ0ciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/35NGT2lm6mfHlNAkMu/giphy.gif"  />
+<img align="center" height="150" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmJrZDF3YmpsZDZkOXIxMTNoZXI1eTA0Zmx6MGRlZHN5a3hnZ3ExciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ToMjGpxTlAYheykhQQw/giphy.gif"  />
 
 <!-- ###
 
@@ -108,6 +108,7 @@ Frameworks             |  Language
 <!-- <img src="https://raw.githubusercontent.com/Wahyundra/Wahyundra/snake-output/snake.svg" alt="Snake animation" /> -->
 
 ### My Favorite Music 🎵
+---
 
 ![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=31a5jgeixe5keqjcypbfleeipdbe&unique={true|1|on|yes})
 
